@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="13.4.2" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.8">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\BAMWatchtower.ServiceDefaults\BAMWatchtower.ServiceDefaults.csproj" />
+    <ProjectReference Include="..\BAMWatchtower.Core\BAMWatchtower.Core.csproj" />
+    <ProjectReference Include="..\BAMWatchtower.Modules.Auth\BAMWatchtower.Modules.Auth.csproj" />
+    <ProjectReference Include="..\BAMWatchtower.Modules.Towns\BAMWatchtower.Modules.Towns.csproj" />
+  </ItemGroup>
+
+</Project>

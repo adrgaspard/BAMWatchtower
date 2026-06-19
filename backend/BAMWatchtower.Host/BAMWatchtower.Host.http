@@ -1,0 +1,6 @@
+@BAMWatchtower.Host_HostAddress = http://localhost:5194
+
+GET {{BAMWatchtower.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

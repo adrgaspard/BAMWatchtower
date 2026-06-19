@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/BAMWatchtower.Core/BAMWatchtower.Core.csproj" />
+    <Project Path="backend/BAMWatchtower.Host/BAMWatchtower.Host.csproj" />
+    <Project Path="backend/BAMWatchtower.Migrator/BAMWatchtower.Migrator.csproj" />
+    <Project Path="backend/BAMWatchtower.Modules.Auth/BAMWatchtower.Modules.Auth.csproj" />
+    <Project Path="backend/BAMWatchtower.Modules.Towns/BAMWatchtower.Modules.Towns.csproj" />
+  </Folder>
+  <Project Path="BAMWatchtower.AppHost/BAMWatchtower.AppHost.csproj" />
+  <Project Path="BAMWatchtower.ServiceDefaults/BAMWatchtower.ServiceDefaults.csproj" />
+</Solution>

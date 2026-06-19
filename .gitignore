@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+TestResults/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Aspire
+.aspiresessiontoken
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Secrets
+appsettings.*.json
+!appsettings.Development.json
+*.pfx
+*.key
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-BAMWatchtower.Migrator-aebe9abb-a048-4068-a93c-4a0fa465c46e</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="13.4.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.8" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\BAMWatchtower.ServiceDefaults\BAMWatchtower.ServiceDefaults.csproj" />
+    <ProjectReference Include="..\BAMWatchtower.Modules.Auth\BAMWatchtower.Modules.Auth.csproj" />
+    <ProjectReference Include="..\BAMWatchtower.Modules.Towns\BAMWatchtower.Modules.Towns.csproj" />
+  </ItemGroup>
+</Project>
